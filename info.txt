@@ -1,2 +1,2 @@
-51b8170a291c6c467d1018bbe86bfe428032805344b16731941e7c1a1e08f638dd4baec728720596b8252bfb054ddeae1b7fa69e06fda003a93d519c337eb400
-{"id": "daftar-putar", "versi": "1.0", "ikon": "ulang", "api": 4, "nama": "Daftar putar", "ket": "Putar beberapa video atau lagu berurutan. Semua video tampil sebagai satu input, lagu masuk ke Audio Mixer", "nama_en": "Playlist", "ket_en": "Play several videos or songs in order. All videos show as one input, and songs go to the Audio Mixer", "ukuran": 24789}
+965d53a197526eaba05d9b68ae56dd6f19ce14a41f43212913f8bcdd1b2e16c64e6036d8bfa9ff7d1a5b4520180cc6e4abcb44c1f4ea83d84a2a1bf0c4551709
+{"id": "daftar-putar", "versi": "1.1", "ikon": "ulang", "api": 4, "nama": "Daftar putar", "ket": "Putar beberapa video atau lagu berurutan. Semua video tampil sebagai satu input, lagu masuk ke Audio Mixer", "nama_en": "Playlist", "ket_en": "Play several videos or songs in order. All videos show as one input, and songs go to the Audio Mixer", "ukuran": 34284}
