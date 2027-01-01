@@ -4,4 +4,4 @@ Putar beberapa video atau lagu berurutan. Semua video tampil sebagai satu input,
 
 Plugin untuk MiphoMix. Pasang dari dalam aplikasi: menu Plugin, lalu Unduh.
 
-Versi terbaru: 1.2
+Versi terbaru: 1.3
